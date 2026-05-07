@@ -32,7 +32,9 @@ export default function Projects() {
                   <span key={tag}>{tag}</span>
                 ))}
               </div>
-              <a href={project.liveDemo} target="_blank" rel="noreferrer">
+              <a href={project.liveDemo}
+                target="_blank"
+                rel="noreferrer">
                 {t.liveDemo}
                 <FiArrowUpRight />
               </a>

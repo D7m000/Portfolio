@@ -18,7 +18,7 @@ export const projects = [
     title: "Logistics Excellence",
     category: "Logistics",
     preview: logisticsExcellencePreview,
-    liveDemo: "https://logistics-excellence.netlify.app/login",
+    liveDemo: "https://logistics-excellence.netlify.app",
     gradient: "from-[#0f766e] to-[#f59e0b]",
     tags: ["Operations", "Auth flow", "Business tools"],
   },
