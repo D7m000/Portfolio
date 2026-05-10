@@ -3,7 +3,7 @@ import { FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
 import { useLang } from "../../hooks/useLang";
 
 const socialLinks = [
-  { label: "GitHub", href: "https://github.com/D7h000", icon: FiGithub },
+  { label: "GitHub", href: "https://github.com/D7m000", icon: FiGithub },
   { label: "X", href: "https://x.com/_d7m____", icon: FaXTwitter },
   { label: "Instagram", href: "https://instagram.com/_d7m___", icon: FaInstagram },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/abdulrahman-al-qirshawi", icon: FaLinkedinIn },
