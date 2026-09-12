@@ -1,14 +1,12 @@
 import { useState } from "react";
 import { FiGithub, FiMail, FiSend } from "react-icons/fi";
-import { FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
+import { FaLinkedinIn } from "react-icons/fa6";
 import { useLang } from "../../hooks/useLang";
 
 const contactLinks = [
-  { label: "Email", href: "mailto:qabdulrahman67@gmail.com", icon: FiMail },
-  { label: "GitHub", href: "https://github.com/D7h000", icon: FiGithub },
+  { label: "Email", href: "mailto:abdulrahman.alqirshawii@gmail.com", icon: FiMail },
+  { label: "GitHub", href: "https://github.com/D7m000", icon: FiGithub },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/abdulrahman-al-qirshawi", icon: FaLinkedinIn },
-  { label: "X", href: "https://x.com/_d7m____", icon: FaXTwitter },
-  { label: "Instagram", href: "https://instagram.com/_d7m___", icon: FaInstagram },
 ];
 
 export default function Contact() {
@@ -23,7 +21,7 @@ export default function Contact() {
     const formData = new FormData(form);
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/qabdulrahman67@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/abdulrahman.alqirshawii@gmail.com", {
         method: "POST",
         body: formData,
         headers: {
@@ -53,7 +51,7 @@ export default function Contact() {
       <div className="contact-layout pt-4">
         <form
           className="contact-form"
-          action="https://formsubmit.co/qabdulrahman67@gmail.com"
+          action="https://formsubmit.co/abdulrahman.alqirshawii@gmail.com"
           method="POST"
           onSubmit={handleSubmit}
         >
